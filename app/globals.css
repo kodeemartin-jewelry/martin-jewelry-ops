@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #10243a;
+  --baby: #dceaf5;
+  --cream: #faf8f4;
+}
+
+html,
+body {
+  background: var(--cream);
+  color: var(--navy);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-ink-line bg-white;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.18em] text-navy-600;
+  }
+  .h-display {
+    @apply font-serif text-navy;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-4 py-2.5 text-sm font-semibold transition
+      disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-navy text-white hover:bg-navy-700;
+  }
+  .btn-secondary {
+    @apply btn border border-ink-line bg-white text-navy hover:bg-baby-50;
+  }
+  .btn-soft {
+    @apply btn bg-baby text-navy hover:bg-baby-200;
+  }
+  .btn-danger {
+    @apply btn border border-rose bg-white text-rose-text hover:bg-rose;
+  }
+  .input {
+    @apply w-full rounded-lg border border-ink-line bg-white px-3 py-2.5 text-[15px] text-navy placeholder:text-ink-muted/70
+      focus:border-navy-600 focus:outline-none focus:ring-2 focus:ring-baby;
+  }
+  .label {
+    @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-ink-muted;
+  }
+  .pill {
+    @apply inline-flex items-center whitespace-nowrap rounded-full px-3 py-1 text-xs font-semibold;
+  }
+  .row-link {
+    @apply block rounded-lg px-1 transition hover:bg-baby-50;
+  }
+}

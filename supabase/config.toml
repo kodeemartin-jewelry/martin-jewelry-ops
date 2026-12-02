@@ -1,0 +1,6 @@
+# Minimal Supabase CLI config so `supabase link` and `supabase db push` can apply supabase/migrations.
+project_id = "martin-jewelry-ops"
+
+[auth]
+# Staff are invited by an admin; nobody can sign themselves up.
+enable_signup = false
